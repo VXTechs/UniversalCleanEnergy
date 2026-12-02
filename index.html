@@ -237,5 +237,28 @@
     </div>
 
     <script src="app.js"></script>
+    <!-- Agentforce / MIAW Embedded Messaging -->
+    <script type="text/javascript">
+        function initEmbeddedMessaging() {
+            try {
+                embeddedservice_bootstrap.settings.language = 'en_US';
+                embeddedservice_bootstrap.init(
+                    '00DkP000000AEWO',
+                    'Monthly_Usage_Assistant',
+                    'https://calcca-dev-ed.develop.my.site.com/ESWMonthlyUsage1796131574969',
+                    {
+                        scrt2URL: 'https://calcca-dev-ed.develop.my.salesforce-scrt.com'
+                    }
+                );
+            } catch (err) {
+                console.error('Error loading Embedded Messaging: ', err);
+            }
+        }
+    </script>
+    <script
+        type="text/javascript"
+        src="https://calcca-dev-ed.develop.my.site.com/ESWMonthlyUsage1796131574969/assets/js/bootstrap.min.js"
+        onload="initEmbeddedMessaging()"
+    ></script>
 </body>
 </html>
